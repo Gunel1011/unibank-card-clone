@@ -1,0 +1,9 @@
+@use "./base";
+
+// components
+@use "./components/header";
+@use "./components/buuton";
+@use "./components/card";
+
+// pages
+@use "./pages/home";

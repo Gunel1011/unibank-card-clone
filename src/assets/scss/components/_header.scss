@@ -1,0 +1,20 @@
+.header {
+    margin-top: 50px;
+  .container {
+    .row {
+      .navbar {
+        .nav-list {
+          display: flex;
+          gap: 15px;
+          .list-item {
+            a {
+              font-size: 18px;
+              color: #fff;
+              font-weight: 700;
+            }
+          }
+        }
+      }
+    }
+  }
+}

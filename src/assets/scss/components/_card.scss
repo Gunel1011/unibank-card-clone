@@ -1,0 +1,27 @@
+.cards {
+  background-color: #1a1a1a;
+  padding: 45px 65px;
+  color: #fff;
+  border-radius: 10px;
+  width: 543px;
+  .img {
+    width: 315px;
+    height: 199px;
+    img {
+      width: 315px;
+      height: 199px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+  }
+  .card-title {
+    font-size: 24px;
+    font-weight: 800;
+    margin: 20px 0;
+  }
+  .card-text{
+    font-size: 17px;
+    font-weight: 400;
+    margin-bottom: 50px;
+  }
+}
